@@ -286,7 +286,7 @@ var TeamLists = {
 		{
 			id: "SSR",
 			color: "#4EDAD0",
-			icon: "https://omegastrikers.wiki.gg/images/thumb/SSR.png",
+			icon: "https://omegastrikers.wiki.gg/images/SSR.png",
 		},
 		{
 			id: "BeeTeam",
