@@ -256,37 +256,37 @@ var TeamLists = {
 		{
 			id: "DemonDrive",
 			color: "#92EEDE",
-			icon: "https://images2.imgbox.com/28/4e/uhbzMTBL_o.png",
+			icon: "https://omegastrikers.wiki.gg/images/TeamDD.png",
 		},
 		{
 			id: "FrostFire",
 			color: "#FEC855",
-			icon: "https://images2.imgbox.com/8e/dc/M3QBJSqs_o.png",
+			icon: "https://omegastrikers.wiki.gg/images/TeamFrostFire.png",
 		},
 		{
 			id: "ByteBreaker",
 			color: "#EB819B",
-			icon: "https://images2.imgbox.com/09/1b/nJFWPFqX_o.png",
+			icon: "https://omegastrikers.wiki.gg/images/TeamBB.png",
 		},
 		{
 			id: "ClaironCorp",
 			color: "#51FFB8",
-			icon: "https://images2.imgbox.com/91/ff/DzSpRxq5_o.png",
+			icon: "https://omegastrikers.wiki.gg/images/TeamCC.png",
 		},
 		{
 			id: "Embermonarchy",
 			color: "#FEDF60",
-			icon: "https://images2.imgbox.com/eb/e4/qegeYCql_o.png",
+			icon: "https://omegastrikers.wiki.gg/images/TeamEM.png",
 		},
 		{
 			id: "Maelstrom",
 			color: "#9D45FF",
-			icon: "https://images2.imgbox.com/0b/81/dVDFqmHA_o.png",
+			icon: "https://omegastrikers.wiki.gg/images/TeamMaelstrom.png",
 		},
 		{
 			id: "SSR",
 			color: "#4EDAD0",
-			icon: "https://images2.imgbox.com/2d/82/PCucAIDk_o.png",
+			icon: "https://omegastrikers.wiki.gg/images/thumb/SSR.png",
 		},
 		{
 			id: "BeeTeam",
