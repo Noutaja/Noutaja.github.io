@@ -1,5 +1,5 @@
 $(
-	'<link id="chanfavicon" href="https://images2.imgbox.com/a0/f5/ESeunKnt_o.png" type="image/x-icon" rel="shortcut icon" />'
+	'<link id="chanfavicon" href="https://images4.imgbox.com/26/9d/tmUf029B_o.png" type="image/x-icon" rel="shortcut icon" />'
 ).appendTo("head");
 $(".navbar-brand")
 	.attr("href", "https://boards.4chan.org/vg/catalog#s=%2Fomg%2F")
