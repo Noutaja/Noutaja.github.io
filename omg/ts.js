@@ -2,7 +2,7 @@ var TeamLists = {};
 var AllTeams = {};
 var CurrentTeamList = null;
 var CurrentTeamListName;
-var defaultIconSrc = "https://images2.imgbox.com/a0/f5/ESeunKnt_o.png";
+var defaultIconSrc = "https://images4.imgbox.com/26/9d/tmUf029B_o.png";
 var scrollingToTeam = false;
 
 function setTeamList(teamList) {
