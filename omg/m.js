@@ -6,7 +6,7 @@ $(".navbar-brand")
 	.text(" /omg/ League")
 	.css("padding", "0 10px 0 0")
 	.prepend(
-		'<img src="https://images2.imgbox.com/a0/f5/ESeunKnt_o.png" style="display: inline;" height="20"/>'
+		'<img src="https://images4.imgbox.com/26/9d/tmUf029B_o.png" style="display: inline;" height="20"/>'
 	);
 $("head").append(
 	'<script type="text/javascript" src="https://noutaja.github.io/omg/nnd.js">'
